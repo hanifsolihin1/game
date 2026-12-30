@@ -1,0 +1,6 @@
+{
+  "name": "Hanif Solihin Sim",
+  "description": "Game 2D simulasi kehidupan sehari-hari Hanif Solihin lengkap dalam satu file HTML dengan upload background menu, upload karakter, status Energi/Mood/Lapar/Uang/Waktu, dan kontrol sentuh responsif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
